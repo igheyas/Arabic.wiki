@@ -6,5 +6,9 @@ Welcome to the Arabic wiki!
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
+# H
+
+[Him](https://github.com/igheyas/Arabic/wiki/Him)
+
 # N
 [No](https://github.com/igheyas/Arabic/wiki/No)
