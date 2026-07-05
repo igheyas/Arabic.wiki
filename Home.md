@@ -2,4 +2,4 @@ Welcome to the Arabic wiki!
 
 
 # N
-[No]()
+[No](https://github.com/igheyas/Arabic/wiki/No)
