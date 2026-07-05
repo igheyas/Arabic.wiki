@@ -1,6 +1,8 @@
 Welcome to the Arabic wiki!
 # E
 
+[Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
+
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
 
 # G
