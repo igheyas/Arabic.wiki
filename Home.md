@@ -23,6 +23,9 @@ Welcome to the Arabic wiki!
 
 # S
 
+[Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
+
+
 [Slumber](https://github.com/igheyas/Arabic/wiki/Slumber)
 
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
