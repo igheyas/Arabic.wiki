@@ -17,6 +17,9 @@ Welcome to the Arabic wiki!
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
 
+# O
+
+[Overtake](https://github.com/igheyas/Arabic/wiki/Overtakes-him)
 
 # S
 
