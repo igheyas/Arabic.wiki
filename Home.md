@@ -32,5 +32,5 @@ Welcome to the Arabic wiki!
 
 # T
 
-[To]()
+[To](https://github.com/igheyas/Arabic/wiki/To)
 
