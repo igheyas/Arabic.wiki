@@ -1,4 +1,10 @@
 Welcome to the Arabic wiki!
+
+# A
+
+[And](https://github.com/igheyas/Arabic/wiki/And)
+
+
 # E
 
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
