@@ -10,6 +10,8 @@ Welcome to the Arabic wiki!
 
 # H
 
+[Heaven](https://github.com/igheyas/Arabic/wiki/Heaven)
+
 [Him](https://github.com/igheyas/Arabic/wiki/Him)
 
 # I
