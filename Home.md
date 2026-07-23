@@ -12,6 +12,10 @@ Welcome to the Arabic wiki!
 
 [Him](https://github.com/igheyas/Arabic/wiki/Him)
 
+# I
+
+[In](https://github.com/igheyas/Arabic/wiki/In)
+
 # N
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
