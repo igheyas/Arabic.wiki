@@ -34,3 +34,6 @@ Welcome to the Arabic wiki!
 
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
+# W
+
+[Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
