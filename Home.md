@@ -7,6 +7,8 @@ Welcome to the Arabic wiki!
 
 # E
 
+[Earth](https://github.com/igheyas/Arabic/wiki/Earth)
+
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
