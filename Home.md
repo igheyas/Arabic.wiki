@@ -33,6 +33,8 @@ Welcome to the Arabic wiki!
 
 # O
 
+[The one](https://github.com/igheyas/Arabic/wiki/The-One)
+
 [Overtake](https://github.com/igheyas/Arabic/wiki/Overtakes-him)
 
 # S
