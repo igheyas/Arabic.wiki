@@ -51,3 +51,5 @@ Welcome to the Arabic wiki!
 # W
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
+
+[Who](https://github.com/igheyas/Arabic/wiki/Who)
