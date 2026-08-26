@@ -21,6 +21,8 @@ Welcome to the Arabic wiki!
 
 # H
 
+[In whose Hand](https://github.com/igheyas/Arabic/wiki/In-Whose-hand)
+
 [He](https://github.com/igheyas/Arabic/wiki/He)
 
 [Heaven](https://github.com/igheyas/Arabic/wiki/Heaven)
