@@ -21,6 +21,8 @@ Welcome to the Arabic wiki!
 
 # H
 
+[He](https://github.com/igheyas/Arabic/wiki/He)
+
 [Heaven](https://github.com/igheyas/Arabic/wiki/Heaven)
 
 [Him](https://github.com/igheyas/Arabic/wiki/Him)
