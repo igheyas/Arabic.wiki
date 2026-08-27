@@ -49,6 +49,9 @@ Welcome to the Arabic wiki!
 
 [Overtake](https://github.com/igheyas/Arabic/wiki/Overtakes-him)
 
+# P
+[With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
+
 # S
 
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
@@ -68,4 +71,3 @@ Welcome to the Arabic wiki!
 
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
-[With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
