@@ -6,7 +6,7 @@ Welcome to the Arabic wiki!
 
 # B
 
-[Blessed is]()
+[Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
 # E
 
