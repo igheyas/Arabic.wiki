@@ -67,3 +67,5 @@ Welcome to the Arabic wiki!
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
 
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
+
+[With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
