@@ -36,6 +36,9 @@ Welcome to the Arabic wiki!
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
 # N
+
+[Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
+
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
