@@ -33,6 +33,8 @@ Welcome to the Arabic wiki!
 
 [In](https://github.com/igheyas/Arabic/wiki/In)
 
+[Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
+
 # N
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
