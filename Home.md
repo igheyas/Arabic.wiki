@@ -35,6 +35,10 @@ Welcome to the Arabic wiki!
 
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
+# K
+
+[He knows](https://github.com/igheyas/Arabic/wiki/Know)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
