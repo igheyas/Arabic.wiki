@@ -35,7 +35,7 @@ Welcome to the Arabic wiki!
 
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
-[Is]()
+[Is](https://github.com/igheyas/Arabic/wiki/Is)
 
 
 
