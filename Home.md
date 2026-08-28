@@ -70,6 +70,7 @@ Welcome to the Arabic wiki!
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
 # W
+[What](https://github.com/igheyas/Arabic/wiki/whatever)
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
 
