@@ -6,6 +6,8 @@ Welcome to the Arabic wiki!
 
 # B
 
+[Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
+
 [Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
 # E
