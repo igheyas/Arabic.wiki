@@ -35,6 +35,10 @@ Welcome to the Arabic wiki!
 
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
+[Is]()
+
+
+
 # K
 
 [He knows](https://github.com/igheyas/Arabic/wiki/Know)
