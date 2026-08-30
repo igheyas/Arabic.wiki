@@ -16,6 +16,8 @@ Welcome to the Arabic wiki!
 
 [Earth](https://github.com/igheyas/Arabic/wiki/Earth)
 
+[Encompass](https://github.com/igheyas/Arabic/wiki/Encompass)
+
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
