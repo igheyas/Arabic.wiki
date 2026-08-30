@@ -4,6 +4,8 @@ Welcome to the Arabic wiki!
 
 [And](https://github.com/igheyas/Arabic/wiki/And)
 
+[After them](https://github.com/igheyas/Arabic/wiki/After-them)
+
 # B
 
 [Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
