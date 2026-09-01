@@ -33,6 +33,8 @@ Welcome to the Arabic wiki!
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
+[The Most Great](https://github.com/igheyas/Arabic/wiki/The-Most-Great)
+
 [Guarding Both of them](https://github.com/igheyas/Arabic/wiki/Guarding-Both-of-Them)
 
 # H
