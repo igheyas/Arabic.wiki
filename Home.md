@@ -93,6 +93,8 @@ Welcome to the Arabic wiki!
 
 # T
 
+[His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
+
 [Makes him tired} (Makes him tired)
 
 [To](https://github.com/igheyas/Arabic/wiki/To)
