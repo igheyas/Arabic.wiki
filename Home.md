@@ -24,6 +24,10 @@ Welcome to the Arabic wiki!
 
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
 
+# F
+
+[From](https://github.com/igheyas/Arabic/wiki/From)
+
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
