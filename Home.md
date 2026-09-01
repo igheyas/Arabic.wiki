@@ -94,3 +94,5 @@ Welcome to the Arabic wiki!
 
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
+[He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
+
