@@ -87,6 +87,8 @@ Welcome to the Arabic wiki!
 
 # T
 
+[Makes him tired} (Makes him tired)
+
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
 # W
