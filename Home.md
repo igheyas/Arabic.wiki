@@ -33,6 +33,8 @@ Welcome to the Arabic wiki!
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
+[Guarding Both of them](https://github.com/igheyas/Arabic/wiki/Guarding-Both-of-Them)
+
 # H
 
 [In whose Hand](https://github.com/igheyas/Arabic/wiki/In-Whose-hand)
