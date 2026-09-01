@@ -95,7 +95,7 @@ Welcome to the Arabic wiki!
 
 [His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
 
-[Makes him tired} (Makes him tired)
+[Makes him tired} (https://github.com/igheyas/Arabic/wiki/Makes-him-tired)
 
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
