@@ -55,6 +55,8 @@ Welcome to the Arabic wiki!
 
 [He knows](https://github.com/igheyas/Arabic/wiki/Know)
 
+[His Knowledge](https://github.com/igheyas/Arabic/wiki/His-Knowledge)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
