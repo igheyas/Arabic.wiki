@@ -91,7 +91,7 @@ Welcome to the Arabic wiki!
 # P
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
-[All-Powerful]()
+[All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
 
 # S
 
