@@ -76,6 +76,10 @@ Welcome to the Arabic wiki!
 
 [His Knowledge](https://github.com/igheyas/Arabic/wiki/His-Knowledge)
 
+# L
+
+[and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
