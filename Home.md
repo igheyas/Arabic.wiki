@@ -19,6 +19,8 @@ Welcome to the Arabic wiki!
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 # D
+[Death](https://github.com/igheyas/Arabic/wiki/Death)
+
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
 # E
