@@ -115,6 +115,7 @@ Welcome to the Arabic wiki!
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
 # T
+[He may test you](https://github.com/igheyas/Arabic/wiki/He-may-test)
 
 [His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
 
