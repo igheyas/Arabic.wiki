@@ -14,6 +14,10 @@ Welcome to the Arabic wiki!
 
 [Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
+# C
+
+[Created](https://github.com/igheyas/Arabic/wiki/Created)
+
 # D
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
