@@ -82,6 +82,8 @@ Welcome to the Arabic wiki!
 
 [The one](https://github.com/igheyas/Arabic/wiki/The-One)
 
+[The one who](https://github.com/igheyas/Arabic/wiki/He)
+
 [Over](https://github.com/igheyas/Arabic/wiki/Over)
 
 
