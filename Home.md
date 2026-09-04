@@ -91,6 +91,8 @@ Welcome to the Arabic wiki!
 # P
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
+[All-Powerful]()
+
 # S
 
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
