@@ -25,6 +25,8 @@ Welcome to the Arabic wiki!
 
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
+[Every](https://github.com/igheyas/Arabic/wiki/Every)
+
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
 
 [Extends](https://github.com/igheyas/Arabic/wiki/Extends)
