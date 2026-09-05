@@ -128,6 +128,8 @@ Welcome to the Arabic wiki!
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
 
+[Which of You](https://github.com/igheyas/Arabic/wiki/Which-of-You)
+
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
