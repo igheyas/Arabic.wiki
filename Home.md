@@ -12,6 +12,8 @@ Welcome to the Arabic wiki!
 
 [Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
 
+[Best](https://github.com/igheyas/Arabic/wiki/Best)
+
 [Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
 # C
