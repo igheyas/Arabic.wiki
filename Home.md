@@ -23,6 +23,10 @@ Welcome to the Arabic wiki!
 # D
 [Death](https://github.com/igheyas/Arabic/wiki/Death)
 
+[Deed]()
+
+
+
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
 # E
