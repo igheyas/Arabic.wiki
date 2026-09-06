@@ -44,6 +44,8 @@ Welcome to the Arabic wiki!
 
 # F
 
+[Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
+
 [From](https://github.com/igheyas/Arabic/wiki/From)
 
 # G
