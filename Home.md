@@ -120,6 +120,7 @@ Welcome to the Arabic wiki!
 [All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
 
 # S
+[You see](https://github.com/igheyas/Arabic/wiki/You-See)
 
 [Seven](https://github.com/igheyas/Arabic/wiki/Seven)
 
