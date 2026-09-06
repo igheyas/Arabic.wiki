@@ -21,6 +21,8 @@ Welcome to the Arabic wiki!
 
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
+[Creation](https://github.com/igheyas/Arabic/wiki/Creation)
+
 # D
 [Death](https://github.com/igheyas/Arabic/wiki/Death)
 
