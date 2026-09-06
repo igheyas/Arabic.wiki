@@ -21,6 +21,8 @@ Welcome to the Arabic wiki!
 
 # C
 
+[Can](https://github.com/igheyas/Arabic/wiki/Can)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
