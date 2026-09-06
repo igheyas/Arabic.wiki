@@ -118,6 +118,8 @@ Welcome to the Arabic wiki!
 
 # S
 
+[Seven](https://github.com/igheyas/Arabic/wiki/Seven)
+
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
 
 
