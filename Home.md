@@ -53,6 +53,8 @@ Welcome to the Arabic wiki!
 
 [Fault](https://github.com/igheyas/Arabic/wiki/Fault)
 
+[Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
+
 [Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
 
 [From](https://github.com/igheyas/Arabic/wiki/From)
