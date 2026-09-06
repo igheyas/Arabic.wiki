@@ -85,6 +85,10 @@ Welcome to the Arabic wiki!
 
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
+# M
+
+[All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
