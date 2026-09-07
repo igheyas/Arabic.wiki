@@ -135,6 +135,8 @@ Welcome to the Arabic wiki!
 
 [So Return](https://github.com/igheyas/Arabic/wiki/So-Return)
 
+[Will Return](https://github.com/igheyas/Arabic/wiki/Will-Return)
+
 # S
 [You see](https://github.com/igheyas/Arabic/wiki/You-See)
 
