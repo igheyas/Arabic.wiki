@@ -145,6 +145,8 @@ Welcome to the Arabic wiki!
 
 [Slumber](https://github.com/igheyas/Arabic/wiki/Slumber)
 
+[So](https://github.com/igheyas/Arabic/wiki/So)
+
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
 # T
