@@ -150,6 +150,8 @@ Welcome to the Arabic wiki!
 # T
 [He may test you](https://github.com/igheyas/Arabic/wiki/He-may-test)
 
+[Then]()
+
 [His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
 
 [Makes him tired](https://github.com/igheyas/Arabic/wiki/Makes-him-tired)
