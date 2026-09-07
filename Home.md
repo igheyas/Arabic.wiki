@@ -160,6 +160,8 @@ Welcome to the Arabic wiki!
 
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
+[Twice](https://github.com/igheyas/Arabic/wiki/Twice)
+
 # V
 
 [Vision](https://github.com/igheyas/Arabic/wiki/The-Vision)
