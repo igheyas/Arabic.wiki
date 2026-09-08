@@ -82,6 +82,8 @@ Welcome to the Arabic wiki!
 
 [Him](https://github.com/igheyas/Arabic/wiki/Him)
 
+[Humbled](https://github.com/igheyas/Arabic/wiki/Humbled)
+
 # I
 
 [In](https://github.com/igheyas/Arabic/wiki/In)
