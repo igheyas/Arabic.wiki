@@ -23,6 +23,8 @@ Welcome to the Arabic wiki!
 
 [Can](https://github.com/igheyas/Arabic/wiki/Can)
 
+[And certainly](https://github.com/igheyas/Arabic/wiki/And-certainly)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
