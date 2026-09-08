@@ -13,6 +13,8 @@ Welcome to the Arabic wiki!
 
 # B
 
+[We have Beautified](https://github.com/igheyas/Arabic/wiki/Beautified-them)
+
 [Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
 
 [Best](https://github.com/igheyas/Arabic/wiki/Best)
