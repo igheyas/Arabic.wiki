@@ -177,6 +177,8 @@ Welcome to the Arabic wiki!
 
 [Which of You](https://github.com/igheyas/Arabic/wiki/Which-of-You)
 
+[While it](https://github.com/igheyas/Arabic/wiki/While-it)
+
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
