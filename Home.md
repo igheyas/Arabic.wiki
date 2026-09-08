@@ -118,6 +118,8 @@ Welcome to the Arabic wiki!
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
 
+[Nearest](https://github.com/igheyas/Arabic/wiki/Nearest)
+
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
