@@ -53,6 +53,8 @@ Welcome to the Arabic wiki!
 
 [Fault](https://github.com/igheyas/Arabic/wiki/Fault)
 
+[is fatigued](https://github.com/igheyas/Arabic/wiki/fatigued)
+
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
 [Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
