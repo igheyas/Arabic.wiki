@@ -113,6 +113,8 @@ Welcome to the Arabic wiki!
 
 # M
 
+[We have made them](https://github.com/igheyas/Arabic/wiki/We-have-made-them)
+
 [All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
 
 # N
