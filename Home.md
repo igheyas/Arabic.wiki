@@ -36,6 +36,8 @@ Welcome to the Arabic wiki!
 
 [Deed](https://github.com/igheyas/Arabic/wiki/Deed)
 
+[For the Devils](https://github.com/igheyas/Arabic/wiki/For-Devils)
+
 
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
