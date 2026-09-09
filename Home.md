@@ -148,6 +148,8 @@ Welcome to the Arabic wiki!
 
 [All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
 
+[We have prepared](https://github.com/igheyas/Arabic/wiki/We-have-prepared)
+
 # R
 
 [So Return](https://github.com/igheyas/Arabic/wiki/So-Return)
