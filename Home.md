@@ -117,6 +117,8 @@ Welcome to the Arabic wiki!
 
 [All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
 
+[(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
