@@ -107,6 +107,7 @@ Welcome to the Arabic wiki!
 [His Knowledge](https://github.com/igheyas/Arabic/wiki/His-Knowledge)
 
 # L
+[With Lamp](https://github.com/igheyas/Arabic/wiki/With-Lamp)
 
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
