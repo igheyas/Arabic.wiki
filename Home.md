@@ -63,6 +63,8 @@ Welcome to the Arabic wiki!
 
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
+[For them](https://github.com/igheyas/Arabic/wiki/For-them)
+
 [Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
 
 [From](https://github.com/igheyas/Arabic/wiki/From)
@@ -172,6 +174,8 @@ Welcome to the Arabic wiki!
 
 # T
 [He may test you](https://github.com/igheyas/Arabic/wiki/He-may-test)
+
+[For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
 [Then](https://github.com/igheyas/Arabic/wiki/Then)
 
