@@ -185,6 +185,8 @@ Welcome to the Arabic wiki!
 
 [Then](https://github.com/igheyas/Arabic/wiki/Then)
 
+[For those who](https://github.com/igheyas/Arabic/wiki/For-those-who)
+
 [His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
 
 [Makes him tired](https://github.com/igheyas/Arabic/wiki/Makes-him-tired)
