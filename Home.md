@@ -93,6 +93,8 @@ Welcome to the Arabic wiki!
 
 [Heavens](https://github.com/igheyas/Arabic/wiki/Heavens)
 
+[Hell](https://github.com/igheyas/Arabic/wiki/Hell)
+
 [The most high](https://github.com/igheyas/Arabic/wiki/The-most-High)
 
 [Him](https://github.com/igheyas/Arabic/wiki/Him)
