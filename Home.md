@@ -120,6 +120,8 @@ Welcome to the Arabic wiki!
 
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
+[In their Lord](https://github.com/igheyas/Arabic/wiki/in-their-Lord)
+
 # M
 
 [We have made them](https://github.com/igheyas/Arabic/wiki/We-have-made-them)
