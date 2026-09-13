@@ -40,6 +40,8 @@ Welcome to the Arabic wiki!
 
 [Deed](https://github.com/igheyas/Arabic/wiki/Deed)
 
+[Destination](https://github.com/igheyas/Arabic/wiki/Destination)
+
 [For the Devils](https://github.com/igheyas/Arabic/wiki/For-Devils)
 
 [Disbelieved](https://github.com/igheyas/Arabic/wiki/Disbelieved)
