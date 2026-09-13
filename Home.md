@@ -42,6 +42,7 @@ Welcome to the Arabic wiki!
 
 [For the Devils](https://github.com/igheyas/Arabic/wiki/For-Devils)
 
+[Disbelieved](https://github.com/igheyas/Arabic/wiki/Disbelieved)
 
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
