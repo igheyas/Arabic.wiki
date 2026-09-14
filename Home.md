@@ -91,6 +91,8 @@ Welcome to the Arabic wiki!
 
 [He](https://github.com/igheyas/Arabic/wiki/He)
 
+[They will hear](https://github.com/igheyas/Arabic/wiki/They-will-hear)
+
 [Heaven](https://github.com/igheyas/Arabic/wiki/Heaven)
 
 [Heavens](https://github.com/igheyas/Arabic/wiki/Heavens)
