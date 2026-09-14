@@ -76,6 +76,8 @@ Welcome to the Arabic wiki!
 
 [From](https://github.com/igheyas/Arabic/wiki/From)
 
+[From it](https://github.com/igheyas/Arabic/wiki/From-it)
+
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
