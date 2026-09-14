@@ -113,6 +113,8 @@ Welcome to the Arabic wiki!
 
 [Therein](https://github.com/igheyas/Arabic/wiki/Therein)
 
+[Inhaling](https://github.com/igheyas/Arabic/wiki/inhaling)
+
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
 [Is](https://github.com/igheyas/Arabic/wiki/Is)
