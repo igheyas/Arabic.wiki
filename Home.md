@@ -107,6 +107,8 @@ Welcome to the Arabic wiki!
 
 [In](https://github.com/igheyas/Arabic/wiki/In)
 
+[Therein](https://github.com/igheyas/Arabic/wiki/Therein)
+
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
 [Is](https://github.com/igheyas/Arabic/wiki/Is)
