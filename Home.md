@@ -211,6 +211,8 @@ Welcome to the Arabic wiki!
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
 
+[When](https://github.com/igheyas/Arabic/wiki/When)
+
 [Which of You](https://github.com/igheyas/Arabic/wiki/Which-of-You)
 
 [While it](https://github.com/igheyas/Arabic/wiki/While-it)
