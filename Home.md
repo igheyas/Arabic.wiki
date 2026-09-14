@@ -23,7 +23,7 @@ Welcome to the Arabic wiki!
 
 [Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
-
+[Boils up](https://github.com/igheyas/Arabic/wiki/Boils-up)
 
 # C
 
