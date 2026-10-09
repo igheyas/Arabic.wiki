@@ -171,6 +171,9 @@ Welcome to the Arabic wiki!
 [Overtake](https://github.com/igheyas/Arabic/wiki/Overtakes-him)
 
 # P
+
+[Pairs](https://github.com/igheyas/Arabic/wiki/Pairs)
+
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
 [All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
