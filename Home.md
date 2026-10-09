@@ -82,6 +82,8 @@ Welcome to the Arabic wiki!
 
 [From it](https://github.com/igheyas/Arabic/wiki/From-it)
 
+[Of the fruit](https://github.com/igheyas/Arabic/wiki/of-the-fruits)
+
 # G
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
