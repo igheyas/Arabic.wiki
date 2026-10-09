@@ -158,6 +158,8 @@ Welcome to the Arabic wiki!
 
 # O
 
+[and of](https://github.com/igheyas/Arabic/wiki/of)
+
 [The one](https://github.com/igheyas/Arabic/wiki/The-One)
 
 [The one who](https://github.com/igheyas/Arabic/wiki/He)
