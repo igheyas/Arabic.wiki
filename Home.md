@@ -186,6 +186,8 @@ Welcome to the Arabic wiki!
 
 # R
 
+[So that you remember](https://github.com/igheyas/Arabic/wiki/So-that-you-remember)
+
 [So Return](https://github.com/igheyas/Arabic/wiki/So-Return)
 
 [Will Return](https://github.com/igheyas/Arabic/wiki/Will-Return)
