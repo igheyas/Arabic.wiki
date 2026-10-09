@@ -229,6 +229,8 @@ Welcome to the Arabic wiki!
 
 [Twice](https://github.com/igheyas/Arabic/wiki/Twice)
 
+[Two](https://github.com/igheyas/Arabic/wiki/Two)
+
 # V
 
 [Vision](https://github.com/igheyas/Arabic/wiki/The-Vision)
