@@ -140,6 +140,8 @@ Welcome to the Arabic wiki!
 # L
 [With Lamp](https://github.com/igheyas/Arabic/wiki/With-Lamp)
 
+[Lest](https://github.com/igheyas/Arabic/wiki/Lest)
+
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
 [In their Lord](https://github.com/igheyas/Arabic/wiki/in-their-Lord)
