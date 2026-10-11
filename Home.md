@@ -89,6 +89,9 @@ Welcome to the Arabic wiki!
 [Of the fruit](https://github.com/igheyas/Arabic/wiki/of-the-fruits)
 
 # G
+
+[So that you may be guided](https://github.com/igheyas/Arabic/wiki/Guided)
+
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
 [The Most Gracious](https://github.com/igheyas/Arabic/wiki/The-Most-Gracious)
