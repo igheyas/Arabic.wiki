@@ -33,6 +33,8 @@ Welcome to the Arabic wiki!
 
 [Can](https://github.com/igheyas/Arabic/wiki/Can)
 
+[Cast](https://github.com/igheyas/Arabic/wiki/Cast)
+
 [And certainly](https://github.com/igheyas/Arabic/wiki/And-certainly)
 
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
