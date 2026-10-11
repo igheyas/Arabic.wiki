@@ -202,6 +202,8 @@ Welcome to the Arabic wiki!
 
 [Rivers](https://github.com/igheyas/Arabic/wiki/Rivers)
 
+[Roads](https://github.com/igheyas/Arabic/wiki/Roads)
+
 # S
 
 [Shake](https://github.com/igheyas/Arabic/wiki/Shake)
