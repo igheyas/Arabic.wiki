@@ -255,6 +255,8 @@ Welcome to the Arabic wiki!
 
 [While it](https://github.com/igheyas/Arabic/wiki/While-it)
 
+[With](https://github.com/igheyas/Arabic/wiki/with-you)
+
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
@@ -264,4 +266,6 @@ Welcome to the Arabic wiki!
 # Y
 
 [To You](https://github.com/igheyas/Arabic/wiki/To-You)
+
+[You](https://github.com/igheyas/Arabic/wiki/with-you)
 
