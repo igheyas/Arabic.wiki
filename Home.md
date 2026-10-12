@@ -263,6 +263,8 @@ Welcome to the Arabic wiki!
 
 [Soul](https://github.com/igheyas/Arabic/wiki/Soul)
 
+[His spirit](https://github.com/igheyas/Arabic/wiki/His-Spirit)
+
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
 # T
