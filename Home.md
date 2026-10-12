@@ -285,6 +285,8 @@ Welcome to the Arabic wiki!
 [Vision](https://github.com/igheyas/Arabic/wiki/The-Vision)
 
 # W
+[Water](https://github.com/igheyas/Arabic/wiki/Water)
+
 [What](https://github.com/igheyas/Arabic/wiki/whatever)
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
