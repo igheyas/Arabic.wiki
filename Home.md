@@ -170,6 +170,7 @@ Welcome to the Arabic wiki!
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
 
 # O
+[O](https://github.com/igheyas/Arabic/wiki/O)
 
 [and of](https://github.com/igheyas/Arabic/wiki/of)
 
