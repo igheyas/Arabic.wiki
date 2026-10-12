@@ -287,6 +287,8 @@ Welcome to the Arabic wiki!
 
 [Who](https://github.com/igheyas/Arabic/wiki/Who)
 
+[Whom](https://github.com/igheyas/Arabic/wiki/Whom)
+
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
 
 [Woman](https://github.com/igheyas/Arabic/wiki/Woman)
