@@ -96,6 +96,8 @@ Welcome to the Arabic wiki!
 
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
+[For You](https://github.com/igheyas/Arabic/wiki/For-you)
+
 [Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
 
 [From](https://github.com/igheyas/Arabic/wiki/From)
@@ -320,6 +322,8 @@ Welcome to the Arabic wiki!
 [Wretched is](https://github.com/igheyas/Arabic/wiki/Wretched)
 
 # Y
+
+[For You](https://github.com/igheyas/Arabic/wiki/For-you)
 
 [To You](https://github.com/igheyas/Arabic/wiki/To-You)
 
