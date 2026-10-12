@@ -165,6 +165,8 @@ Welcome to the Arabic wiki!
 
 [So that you may](https://github.com/igheyas/Arabic/wiki/So-that-you-may)
 
+[Men](https://github.com/igheyas/Arabic/wiki/Men)
+
 [All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
 
 [(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
