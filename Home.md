@@ -88,6 +88,8 @@ Welcome to the Arabic wiki!
 
 [is fatigued](https://github.com/igheyas/Arabic/wiki/fatigued)
 
+[Feelings](https://github.com/igheyas/Arabic/wiki/Feelings)
+
 [Fear](https://github.com/igheyas/Arabic/wiki/Fear)
 
 [Firm Mountains](https://github.com/igheyas/Arabic/wiki/firm-mountains)
