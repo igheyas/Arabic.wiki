@@ -280,6 +280,8 @@ Welcome to the Arabic wiki!
 
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
+[Thanks you give](https://github.com/igheyas/Arabic/wiki/Thanks-you-give)
+
 [Then](https://github.com/igheyas/Arabic/wiki/Then)
 
 [Thing](https://github.com/igheyas/Arabic/wiki/Thing1)
