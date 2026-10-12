@@ -150,6 +150,8 @@ Welcome to the Arabic wiki!
 
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
+[Into](https://github.com/igheyas/Arabic/wiki/Into-Him)
+
 [Is](https://github.com/igheyas/Arabic/wiki/Is)
 
 
