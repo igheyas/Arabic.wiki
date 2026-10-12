@@ -173,6 +173,8 @@ Welcome to the Arabic wiki!
 
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
+[Little](https://github.com/igheyas/Arabic/wiki/Little)
+
 [In their Lord](https://github.com/igheyas/Arabic/wiki/in-their-Lord)
 
 # M
