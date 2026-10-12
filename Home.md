@@ -52,6 +52,8 @@ Welcome to the Arabic wiki!
 
 [Disbelieved](https://github.com/igheyas/Arabic/wiki/Disbelieved)
 
+[Dispersed](https://github.com/igheyas/Arabic/wiki/Dispersed)
+
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
 # E
