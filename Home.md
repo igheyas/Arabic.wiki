@@ -214,11 +214,15 @@ Welcome to the Arabic wiki!
 
 # S
 
-[Shake](https://github.com/igheyas/Arabic/wiki/Shake)
+
 
 [You see](https://github.com/igheyas/Arabic/wiki/You-See)
 
 [Seven](https://github.com/igheyas/Arabic/wiki/Seven)
+
+[Shake](https://github.com/igheyas/Arabic/wiki/Shake)
+
+[Single](https://github.com/igheyas/Arabic/wiki/Single)
 
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
 
