@@ -39,6 +39,8 @@ Welcome to the Arabic wiki!
 
 [And certainly](https://github.com/igheyas/Arabic/wiki/And-certainly)
 
+[Clay](https://github.com/igheyas/Arabic/wiki/Clay)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
