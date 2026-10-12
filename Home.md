@@ -161,6 +161,8 @@ Welcome to the Arabic wiki!
 
 [Mankind](https://github.com/igheyas/Arabic/wiki/Mankind)
 
+[Many](https://github.com/igheyas/Arabic/wiki/Many)
+
 [Mates](https://github.com/igheyas/Arabic/wiki/Pairs)
 
 [So that you may](https://github.com/igheyas/Arabic/wiki/So-that-you-may)
