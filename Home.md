@@ -163,6 +163,7 @@ Welcome to the Arabic wiki!
 
 [We have made them](https://github.com/igheyas/Arabic/wiki/We-have-made-them)
 
+[Man](https://github.com/igheyas/Arabic/wiki/Man)
 
 [Mankind](https://github.com/igheyas/Arabic/wiki/Mankind)
 
