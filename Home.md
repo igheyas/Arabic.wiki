@@ -100,6 +100,8 @@ Welcome to the Arabic wiki!
 
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
+[Made good](https://github.com/igheyas/Arabic/wiki/Made-Good)
+
 [The Most Gracious](https://github.com/igheyas/Arabic/wiki/The-Most-Gracious)
 
 [The Most Great](https://github.com/igheyas/Arabic/wiki/The-Most-Great)
@@ -158,6 +160,7 @@ Welcome to the Arabic wiki!
 # M
 
 [We have made them](https://github.com/igheyas/Arabic/wiki/We-have-made-them)
+
 
 [Mankind](https://github.com/igheyas/Arabic/wiki/Mankind)
 
