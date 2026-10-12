@@ -80,6 +80,8 @@ Welcome to the Arabic wiki!
 
 # F
 
+[Fashioned him](https://github.com/igheyas/Arabic/wiki/Fashioned-Him)
+
 [Fault](https://github.com/igheyas/Arabic/wiki/Fault)
 
 [is fatigued](https://github.com/igheyas/Arabic/wiki/fatigued)
