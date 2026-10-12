@@ -254,6 +254,8 @@ Welcome to the Arabic wiki!
 
 [Shake](https://github.com/igheyas/Arabic/wiki/Shake)
 
+[Sight](https://github.com/igheyas/Arabic/wiki/Sight)
+
 [Single](https://github.com/igheyas/Arabic/wiki/Single)
 
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
