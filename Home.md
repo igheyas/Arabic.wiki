@@ -88,6 +88,8 @@ Welcome to the Arabic wiki!
 
 [From](https://github.com/igheyas/Arabic/wiki/From)
 
+[From both of them](https://github.com/igheyas/Arabic/wiki/From-both-of-them)
+
 [From it](https://github.com/igheyas/Arabic/wiki/From-it)
 
 [Of the fruit](https://github.com/igheyas/Arabic/wiki/of-the-fruits)
