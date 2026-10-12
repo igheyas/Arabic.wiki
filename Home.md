@@ -153,6 +153,8 @@ Welcome to the Arabic wiki!
 
 [We have made them](https://github.com/igheyas/Arabic/wiki/We-have-made-them)
 
+[Mankind](https://github.com/igheyas/Arabic/wiki/Mankind)
+
 [So that you may](https://github.com/igheyas/Arabic/wiki/So-that-you-may)
 
 [All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
