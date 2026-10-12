@@ -227,6 +227,8 @@ Welcome to the Arabic wiki!
 
 [So](https://github.com/igheyas/Arabic/wiki/So)
 
+[Soul](https://github.com/igheyas/Arabic/wiki/Soul)
+
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
 # T
