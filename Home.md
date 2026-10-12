@@ -29,6 +29,8 @@ Welcome to the Arabic wiki!
 
 [Boils up](https://github.com/igheyas/Arabic/wiki/Boils-up)
 
+[Breathed him](https://github.com/igheyas/Arabic/wiki/Breathed-him)
+
 [Bursts](https://github.com/igheyas/Arabic/wiki/Bursts)
 
 # C
