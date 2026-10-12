@@ -74,6 +74,8 @@ Welcome to the Arabic wiki!
 
 [Extends](https://github.com/igheyas/Arabic/wiki/Extends)
 
+[An Extract](https://github.com/igheyas/Arabic/wiki/An-Extract)
+
 # F
 
 [Fault](https://github.com/igheyas/Arabic/wiki/Fault)
