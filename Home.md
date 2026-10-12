@@ -19,6 +19,8 @@ Welcome to the Arabic wiki!
 
 [Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
 
+[He Began](https://github.com/igheyas/Arabic/wiki/Began)
+
 [Best](https://github.com/igheyas/Arabic/wiki/Best)
 
 [Of the Blaze](https://github.com/igheyas/Arabic/wiki/Of-the-Blaze)
