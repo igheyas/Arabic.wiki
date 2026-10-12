@@ -289,6 +289,8 @@ Welcome to the Arabic wiki!
 
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
 
+[Woman](https://github.com/igheyas/Arabic/wiki/Woman)
+
 [Wretched is](https://github.com/igheyas/Arabic/wiki/Wretched)
 
 # Y
