@@ -374,6 +374,8 @@ Welcome to the Arabic wiki!
 # W
 [Water](https://github.com/igheyas/Arabic/wiki/Water)
 
+[Waiting](https://github.com/igheyas/Arabic/wiki/Waiting)
+
 [And that we](https://github.com/igheyas/Arabic/wiki/and-that-we)
 
 [What](https://github.com/igheyas/Arabic/wiki/whatever)
