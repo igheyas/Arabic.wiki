@@ -43,7 +43,7 @@ Welcome to the Arabic wiki!
 
 [Clay](https://github.com/igheyas/Arabic/wiki/Clay)
 
-[Clouds](https://github.com/igheyas/Arabic/wiki/Of-the-cloud)
+[Clouds](https://github.com/igheyas/Arabic/wiki/cloud)
 
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
