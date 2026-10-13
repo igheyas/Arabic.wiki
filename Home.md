@@ -142,6 +142,8 @@ Welcome to the Arabic wiki!
 
 [The Most Great](https://github.com/igheyas/Arabic/wiki/The-Most-Great)
 
+[Guards](https://github.com/igheyas/Arabic/wiki/Guards)
+
 [Guarding Both of them](https://github.com/igheyas/Arabic/wiki/Guarding-Both-of-Them)
 
 # H
