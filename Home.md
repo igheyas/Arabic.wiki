@@ -346,6 +346,8 @@ Welcome to the Arabic wiki!
 # W
 [Water](https://github.com/igheyas/Arabic/wiki/Water)
 
+[And that we](https://github.com/igheyas/Arabic/wiki/and-that-we)
+
 [What](https://github.com/igheyas/Arabic/wiki/whatever)
 
 [Whatever](https://github.com/igheyas/Arabic/wiki/whatever)
