@@ -116,6 +116,8 @@ Welcome to the Arabic wiki!
 
 [Floating](https://github.com/igheyas/Arabic/wiki/Floating)
 
+[For he](https://github.com/igheyas/Arabic/wiki/For-him)
+
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
 [For You](https://github.com/igheyas/Arabic/wiki/For-you)
