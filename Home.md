@@ -116,6 +116,8 @@ Welcome to the Arabic wiki!
 
 [Of the fruit](https://github.com/igheyas/Arabic/wiki/of-the-fruits)
 
+[Furthermore](https://github.com/igheyas/Arabic/wiki/Then)
+
 # G
 
 [So that you may be guided](https://github.com/igheyas/Arabic/wiki/Guided)
@@ -204,6 +206,8 @@ Welcome to the Arabic wiki!
 [(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
 
 [Moon](https://github.com/igheyas/Arabic/wiki/Moon)
+
+[Moreover](https://github.com/igheyas/Arabic/wiki/Then)
 
 [Mountain](https://github.com/igheyas/Arabic/wiki/Mountain)
 
