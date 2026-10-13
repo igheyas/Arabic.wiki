@@ -110,6 +110,8 @@ Welcome to the Arabic wiki!
 
 [Firm Mountains](https://github.com/igheyas/Arabic/wiki/firm-mountains)
 
+[Flaming Fires](https://github.com/igheyas/Arabic/wiki/Flaming-fires)
+
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
 [Floating](https://github.com/igheyas/Arabic/wiki/Floating)
