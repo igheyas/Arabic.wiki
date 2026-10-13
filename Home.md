@@ -96,6 +96,8 @@ Welcome to the Arabic wiki!
 
 [Fear](https://github.com/igheyas/Arabic/wiki/Fear)
 
+[Firmly Fixed](https://github.com/igheyas/Arabic/wiki/Firmly-Fixed)
+
 [Firm Mountains](https://github.com/igheyas/Arabic/wiki/firm-mountains)
 
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
