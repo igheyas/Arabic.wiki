@@ -305,6 +305,8 @@ Welcome to the Arabic wiki!
 
 [Thing](https://github.com/igheyas/Arabic/wiki/Thing1)
 
+[Thinking Them](https://github.com/igheyas/Arabic/wiki/Thinking-them)
+
 [For those who](https://github.com/igheyas/Arabic/wiki/For-those-who)
 
 [His Throne](https://github.com/igheyas/Arabic/wiki/His-Throne)
