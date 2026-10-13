@@ -249,6 +249,8 @@ Welcome to the Arabic wiki!
 
 [Pairs](https://github.com/igheyas/Arabic/wiki/Pairs)
 
+[Passes](https://github.com/igheyas/Arabic/wiki/Passes)
+
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
 [All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
