@@ -277,6 +277,8 @@ Welcome to the Arabic wiki!
 
 [His spirit](https://github.com/igheyas/Arabic/wiki/His-Spirit)
 
+[Sun](https://github.com/igheyas/Arabic/wiki/Sun)
+
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
 # T
