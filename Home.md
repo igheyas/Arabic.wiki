@@ -305,6 +305,8 @@ Welcome to the Arabic wiki!
 
 [Single](https://github.com/igheyas/Arabic/wiki/Single)
 
+[Sit](https://github.com/igheyas/Arabic/wiki/Sit)
+
 [Six](https://github.com/igheyas/Arabic/wiki/Six)
 
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
