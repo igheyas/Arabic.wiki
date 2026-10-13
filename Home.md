@@ -244,6 +244,8 @@ Welcome to the Arabic wiki!
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
 
+[Now](https://github.com/igheyas/Arabic/wiki/Now)
+
 # O
 [O](https://github.com/igheyas/Arabic/wiki/O)
 
