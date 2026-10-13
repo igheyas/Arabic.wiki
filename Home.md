@@ -289,6 +289,8 @@ Welcome to the Arabic wiki!
 
 [Single](https://github.com/igheyas/Arabic/wiki/Single)
 
+[Six](https://github.com/igheyas/Arabic/wiki/Six)
+
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
 
 
