@@ -199,6 +199,8 @@ Welcome to the Arabic wiki!
 
 [(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
 
+[Moon](https://github.com/igheyas/Arabic/wiki/Moon)
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
