@@ -269,6 +269,8 @@ Welcome to the Arabic wiki!
 
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
+[Positions](https://github.com/igheyas/Arabic/wiki/Positions)
+
 [All-Powerful](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Powerful)
 
 [We have prepared](https://github.com/igheyas/Arabic/wiki/We-have-prepared)
