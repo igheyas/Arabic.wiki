@@ -353,6 +353,10 @@ Welcome to the Arabic wiki!
 
 [Two](https://github.com/igheyas/Arabic/wiki/Two)
 
+# U
+
+[Used to](https://github.com/igheyas/Arabic/wiki/Used-to)
+
 # V
 
 [Vision](https://github.com/igheyas/Arabic/wiki/The-Vision)
