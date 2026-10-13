@@ -68,6 +68,8 @@ Welcome to the Arabic wiki!
 
 # E
 
+[Each](https://github.com/igheyas/Arabic/wiki/Each)
+
 [Earth](https://github.com/igheyas/Arabic/wiki/Earth)
 
 [Encompass](https://github.com/igheyas/Arabic/wiki/Encompass)
