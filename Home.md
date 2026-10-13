@@ -295,6 +295,8 @@ Welcome to the Arabic wiki!
 
 [Seven](https://github.com/igheyas/Arabic/wiki/Seven)
 
+[Severe](https://github.com/igheyas/Arabic/wiki/Severe)
+
 [Shake](https://github.com/igheyas/Arabic/wiki/Shake)
 
 [Sight](https://github.com/igheyas/Arabic/wiki/Sight)
