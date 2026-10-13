@@ -76,6 +76,8 @@ Welcome to the Arabic wiki!
 
 [Encompass](https://github.com/igheyas/Arabic/wiki/Encompass)
 
+[Epochs](https://github.com/igheyas/Arabic/wiki/Epochs)
+
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
 [Every](https://github.com/igheyas/Arabic/wiki/Every)
