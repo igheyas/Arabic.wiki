@@ -70,6 +70,8 @@ Welcome to the Arabic wiki!
 
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
+[Drop](https://github.com/igheyas/Arabic/wiki/Drop)
+
 # E
 
 [Each](https://github.com/igheyas/Arabic/wiki/Each)
