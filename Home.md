@@ -203,6 +203,8 @@ Welcome to the Arabic wiki!
 
 [Nearest](https://github.com/igheyas/Arabic/wiki/Nearest)
 
+[Night](https://github.com/igheyas/Arabic/wiki/The-Night)
+
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
