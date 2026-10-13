@@ -48,6 +48,8 @@ Welcome to the Arabic wiki!
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
 
 # D
+[Day](https://github.com/igheyas/Arabic/wiki/day)
+
 [Death](https://github.com/igheyas/Arabic/wiki/Death)
 
 [Deed](https://github.com/igheyas/Arabic/wiki/Deed)
