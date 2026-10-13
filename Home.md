@@ -304,6 +304,8 @@ Welcome to the Arabic wiki!
 
 [So](https://github.com/igheyas/Arabic/wiki/So)
 
+[Sought to touch](https://github.com/igheyas/Arabic/wiki/Sought-to-touch)
+
 [Soul](https://github.com/igheyas/Arabic/wiki/Soul)
 
 [His spirit](https://github.com/igheyas/Arabic/wiki/His-Spirit)
