@@ -100,6 +100,8 @@ Welcome to the Arabic wiki!
 
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
+[Floating](https://github.com/igheyas/Arabic/wiki/Floating)
+
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
 [For You](https://github.com/igheyas/Arabic/wiki/For-you)
