@@ -17,6 +17,8 @@ Welcome to the Arabic wiki!
 
 [We have Beautified](https://github.com/igheyas/Arabic/wiki/Beautified-them)
 
+[To Be](https://github.com/igheyas/Arabic/wiki/To-be)
+
 [Before them](https://github.com/igheyas/Arabic/wiki/Before-them)
 
 [He Began](https://github.com/igheyas/Arabic/wiki/Began)
