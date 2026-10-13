@@ -331,6 +331,8 @@ Welcome to the Arabic wiki!
 
 [Thanks you give](https://github.com/igheyas/Arabic/wiki/Thanks-you-give)
 
+[That we](https://github.com/igheyas/Arabic/wiki/That-we)
+
 [Then](https://github.com/igheyas/Arabic/wiki/Then)
 
 [Thing](https://github.com/igheyas/Arabic/wiki/Thing1)
