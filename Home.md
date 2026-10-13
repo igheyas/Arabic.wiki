@@ -224,6 +224,8 @@ Welcome to the Arabic wiki!
 
 [The one who](https://github.com/igheyas/Arabic/wiki/He)
 
+[Orbit](https://github.com/igheyas/Arabic/wiki/Orbit)
+
 [Over](https://github.com/igheyas/Arabic/wiki/Over)
 
 
