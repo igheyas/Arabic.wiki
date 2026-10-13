@@ -205,6 +205,11 @@ Welcome to the Arabic wiki!
 
 [Moon](https://github.com/igheyas/Arabic/wiki/Moon)
 
+[Mountain](https://github.com/igheyas/Arabic/wiki/Mountain)
+
+[Firm Mountains](https://github.com/igheyas/Arabic/wiki/firm-mountains)
+
+
 # N
 
 [Near Him](https://github.com/igheyas/Arabic/wiki/Near-him)
