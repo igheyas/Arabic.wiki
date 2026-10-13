@@ -239,6 +239,8 @@ Welcome to the Arabic wiki!
 
 [and of](https://github.com/igheyas/Arabic/wiki/of)
 
+[On](https://github.com/igheyas/Arabic/wiki/On)
+
 [The one](https://github.com/igheyas/Arabic/wiki/The-One)
 
 [The one who](https://github.com/igheyas/Arabic/wiki/He)
