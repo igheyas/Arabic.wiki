@@ -413,6 +413,8 @@ Welcome to the Arabic wiki!
 
 [Woman](https://github.com/igheyas/Arabic/wiki/Woman)
 
+[Of the worlds](https://github.com/igheyas/Arabic/wiki/Of-the-worlds)
+
 [Wretched is](https://github.com/igheyas/Arabic/wiki/Wretched)
 
 # Y
