@@ -305,7 +305,7 @@ Welcome to the Arabic wiki!
 
 # S
 
-
+[Say](https://github.com/igheyas/Arabic/wiki/Say)
 
 [You see](https://github.com/igheyas/Arabic/wiki/You-See)
 
