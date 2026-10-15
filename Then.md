@@ -1,2 +1,2 @@
 <img width="1226" height="902" alt="image" src="https://github.com/user-attachments/assets/8ee7e190-0c8a-4ce4-b273-2afeb68146ae" />
-https://github.com/igheyas/Arabic/wiki/Then-will-not
+<img width="959" height="620" alt="image" src="https://github.com/user-attachments/assets/b2965adb-2e57-42d5-a68f-6de13e9afc14" />
