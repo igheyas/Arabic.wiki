@@ -112,6 +112,8 @@ Welcome to the Arabic wiki!
 
 [Except](https://github.com/igheyas/Arabic/wiki/Except)
 
+[Expander](https://github.com/igheyas/Arabic/wiki/Expander)
+
 [Extends](https://github.com/igheyas/Arabic/wiki/Extends)
 
 [An Extract](https://github.com/igheyas/Arabic/wiki/An-Extract)
