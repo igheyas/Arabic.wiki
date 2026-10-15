@@ -447,6 +447,8 @@ Welcome to the Arabic wiki!
 
 [Whom](https://github.com/igheyas/Arabic/wiki/Whom)
 
+[Were](https://github.com/igheyas/Arabic/wiki/Were)
+
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
 
 [Willingly](https://github.com/igheyas/Arabic/wiki/Willingly)
