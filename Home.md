@@ -237,6 +237,8 @@ Welcome to the Arabic wiki!
 
 [Little](https://github.com/igheyas/Arabic/wiki/Little)
 
+[Living thing](https://github.com/igheyas/Arabic/wiki/Living-thing)
+
 [In their Lord](https://github.com/igheyas/Arabic/wiki/in-their-Lord)
 
 # M
