@@ -303,6 +303,8 @@ Welcome to the Arabic wiki!
 
 [Will Return](https://github.com/igheyas/Arabic/wiki/Will-Return)
 
+[Rivals](https://github.com/igheyas/Arabic/wiki/Rivals)
+
 [Rivers](https://github.com/igheyas/Arabic/wiki/Rivers)
 
 [Roads](https://github.com/igheyas/Arabic/wiki/Roads)
