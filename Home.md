@@ -309,6 +309,8 @@ Welcome to the Arabic wiki!
 
 [Pairs](https://github.com/igheyas/Arabic/wiki/Pairs)
 
+[Parted](https://github.com/igheyas/Arabic/wiki/Parted)
+
 [Passes](https://github.com/igheyas/Arabic/wiki/Passes)
 
 [Periods](https://github.com/igheyas/Arabic/wiki/Two-Periods)
