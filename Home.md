@@ -281,6 +281,8 @@ Welcome to the Arabic wiki!
 
 [Passes](https://github.com/igheyas/Arabic/wiki/Passes)
 
+[Periods](https://github.com/igheyas/Arabic/wiki/Two-Periods)
+
 [With his Permission](https://github.com/igheyas/Arabic/wiki/With-his-Permission)
 
 [Positions](https://github.com/igheyas/Arabic/wiki/Positions)
