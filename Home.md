@@ -348,6 +348,8 @@ Welcome to the Arabic wiki!
 
 [Sun](https://github.com/igheyas/Arabic/wiki/Sun)
 
+[Sustenance](https://github.com/igheyas/Arabic/wiki/Sustenance)
+
 [Swimming](https://github.com/igheyas/Arabic/wiki/Swimming)
 
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
