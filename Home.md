@@ -5,6 +5,8 @@ Welcome to the Arabic wiki!
 
 [One above another](https://github.com/igheyas/Arabic/wiki/One-above-another)
 
+[Affair](https://github.com/igheyas/Arabic/wiki/Affair)
+
 [And](https://github.com/igheyas/Arabic/wiki/And)
 
 [After them](https://github.com/igheyas/Arabic/wiki/After-them)
