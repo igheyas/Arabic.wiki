@@ -388,6 +388,8 @@ Welcome to the Arabic wiki!
 
 [To](https://github.com/igheyas/Arabic/wiki/To)
 
+[Towards](https://github.com/igheyas/Arabic/wiki/Towards)
+
 [Twice](https://github.com/igheyas/Arabic/wiki/Twice)
 
 [Two](https://github.com/igheyas/Arabic/wiki/Two)
