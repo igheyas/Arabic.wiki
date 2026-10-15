@@ -53,6 +53,8 @@ Welcome to the Arabic wiki!
 
 [Come both of you](https://github.com/igheyas/Arabic/wiki/Come)
 
+[He completed them](https://github.com/igheyas/Arabic/wiki/He-completed-them)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
