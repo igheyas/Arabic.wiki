@@ -384,6 +384,8 @@ Welcome to the Arabic wiki!
 
 [His spirit](https://github.com/igheyas/Arabic/wiki/His-Spirit)
 
+[With strength](https://github.com/igheyas/Arabic/wiki/With-strength)
+
 [Sun](https://github.com/igheyas/Arabic/wiki/Sun)
 
 [Sustenance](https://github.com/igheyas/Arabic/wiki/Sustenance)
