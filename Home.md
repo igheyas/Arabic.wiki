@@ -265,6 +265,8 @@ Welcome to the Arabic wiki!
 
 [Orbit](https://github.com/igheyas/Arabic/wiki/Orbit)
 
+[Outstrip](https://github.com/igheyas/Arabic/wiki/Outstrip)
+
 [Over](https://github.com/igheyas/Arabic/wiki/Over)
 
 
