@@ -214,7 +214,9 @@ Welcome to the Arabic wiki!
 
 [Is](https://github.com/igheyas/Arabic/wiki/Is)
 
+# J
 
+[A joined entity](https://github.com/igheyas/Arabic/wiki/Jointed-entity)
 
 # K
 
