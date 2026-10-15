@@ -321,6 +321,8 @@ Welcome to the Arabic wiki!
 
 [Will Return](https://github.com/igheyas/Arabic/wiki/Will-Return)
 
+[And he revealed](https://github.com/igheyas/Arabic/wiki/Revealed)
+
 [Rivals](https://github.com/igheyas/Arabic/wiki/Rivals)
 
 [Rivers](https://github.com/igheyas/Arabic/wiki/Rivers)
