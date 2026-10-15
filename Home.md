@@ -431,6 +431,8 @@ Welcome to the Arabic wiki!
 
 [He wills](https://github.com/igheyas/Arabic/wiki/He-wills)
 
+[Willingly](https://github.com/igheyas/Arabic/wiki/Willingly)
+
 [Woman](https://github.com/igheyas/Arabic/wiki/Woman)
 
 [Of the worlds](https://github.com/igheyas/Arabic/wiki/Of-the-worlds)
