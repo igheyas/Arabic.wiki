@@ -15,6 +15,8 @@ Welcome to the Arabic wiki!
 
 [With Anything](https://github.com/igheyas/Arabic/wiki/With-Anything)
 
+[For those ask](https://github.com/igheyas/Arabic/wiki/For-those-ask)
+
 # B
 
 [We have Beautified](https://github.com/igheyas/Arabic/wiki/Beautified-them)
