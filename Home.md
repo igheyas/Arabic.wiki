@@ -132,6 +132,8 @@ Welcome to the Arabic wiki!
 
 [Forgiving](https://github.com/igheyas/Arabic/wiki/Forgiving)
 
+[Four](https://github.com/igheyas/Arabic/wiki/Four)
+
 [From](https://github.com/igheyas/Arabic/wiki/From)
 
 [From both of them](https://github.com/igheyas/Arabic/wiki/From-both-of-them)
