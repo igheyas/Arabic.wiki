@@ -84,6 +84,8 @@ Welcome to the Arabic wiki!
 
 [Dispersed](https://github.com/igheyas/Arabic/wiki/Dispersed)
 
+[Do not](https://github.com/igheyas/Arabic/wiki/Do-no)
+
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
 [Drop](https://github.com/igheyas/Arabic/wiki/Drop)
