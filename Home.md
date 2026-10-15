@@ -66,6 +66,8 @@ Welcome to the Arabic wiki!
 
 [Death](https://github.com/igheyas/Arabic/wiki/Death)
 
+[Decree](https://github.com/igheyas/Arabic/wiki/Decree)
+
 [Deed](https://github.com/igheyas/Arabic/wiki/Deed)
 
 [Despised](https://github.com/igheyas/Arabic/wiki/Despised)
