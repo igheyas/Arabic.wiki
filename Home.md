@@ -402,6 +402,7 @@ Welcome to the Arabic wiki!
 
 # U
 
+[Unwillingly](https://github.com/igheyas/Arabic/wiki/Unwillingly)
 [Used to](https://github.com/igheyas/Arabic/wiki/Used-to)
 
 # V
