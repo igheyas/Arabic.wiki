@@ -120,6 +120,8 @@ Welcome to the Arabic wiki!
 
 [For he](https://github.com/igheyas/Arabic/wiki/For-him)
 
+[For it](https://github.com/igheyas/Arabic/wiki/For-it)
+
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
 
 [For You](https://github.com/igheyas/Arabic/wiki/For-you)
