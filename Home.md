@@ -59,6 +59,8 @@ Welcome to the Arabic wiki!
 
 [He completed them](https://github.com/igheyas/Arabic/wiki/He-completed-them)
 
+[Constructed](https://github.com/igheyas/Arabic/wiki/Constructed)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
