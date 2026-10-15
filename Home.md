@@ -64,6 +64,8 @@ Welcome to the Arabic wiki!
 
 [Destination](https://github.com/igheyas/Arabic/wiki/Destination)
 
+[And Determined](https://github.com/igheyas/Arabic/wiki/Determined)
+
 [For the Devils](https://github.com/igheyas/Arabic/wiki/For-Devils)
 
 [Disbelieved](https://github.com/igheyas/Arabic/wiki/Disbelieved)
