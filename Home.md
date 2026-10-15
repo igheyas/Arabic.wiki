@@ -86,6 +86,8 @@ Welcome to the Arabic wiki!
 
 [Epochs](https://github.com/igheyas/Arabic/wiki/Epochs)
 
+[Equal](https://github.com/igheyas/Arabic/wiki/Equal)
+
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
 [Every](https://github.com/igheyas/Arabic/wiki/Every)
