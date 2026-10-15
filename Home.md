@@ -346,6 +346,8 @@ Welcome to the Arabic wiki!
 
 [Slumber](https://github.com/igheyas/Arabic/wiki/Slumber)
 
+[Smoke](https://github.com/igheyas/Arabic/wiki/Smoke)
+
 [So](https://github.com/igheyas/Arabic/wiki/So)
 
 [Sought to touch](https://github.com/igheyas/Arabic/wiki/Sought-to-touch)
