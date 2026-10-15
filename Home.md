@@ -29,6 +29,8 @@ Welcome to the Arabic wiki!
 
 [He Began](https://github.com/igheyas/Arabic/wiki/Began)
 
+[Believe](https://github.com/igheyas/Arabic/wiki/Believe)
+
 [Best](https://github.com/igheyas/Arabic/wiki/Best)
 
 [Of the Blaze](https://github.com/igheyas/Arabic/wiki/Of-the-Blaze)
