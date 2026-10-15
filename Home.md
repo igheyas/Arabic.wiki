@@ -70,6 +70,8 @@ Welcome to the Arabic wiki!
 
 [For the Devils](https://github.com/igheyas/Arabic/wiki/For-Devils)
 
+[He directed](https://github.com/igheyas/Arabic/wiki/He-directed)
+
 [Disbelieved](https://github.com/igheyas/Arabic/wiki/Disbelieved)
 
 [Dispersed](https://github.com/igheyas/Arabic/wiki/Dispersed)
