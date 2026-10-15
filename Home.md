@@ -116,7 +116,7 @@ Welcome to the Arabic wiki!
 
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
-[Floating](https://github.com/igheyas/Arabic/wiki/Floating)
+
 
 [For he](https://github.com/igheyas/Arabic/wiki/For-him)
 
@@ -335,6 +335,8 @@ Welcome to the Arabic wiki!
 [His spirit](https://github.com/igheyas/Arabic/wiki/His-Spirit)
 
 [Sun](https://github.com/igheyas/Arabic/wiki/Sun)
+
+[Swimming](https://github.com/igheyas/Arabic/wiki/Swimming)
 
 [Sustainer](https://github.com/igheyas/Arabic/wiki/Sustainer)
 
