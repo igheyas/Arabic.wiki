@@ -216,6 +216,8 @@ Welcome to the Arabic wiki!
 
 # K
 
+[All-knower](https://github.com/igheyas/Arabic/wiki/All_Knower)
+
 [He knows](https://github.com/igheyas/Arabic/wiki/Know)
 
 [His Knowledge](https://github.com/igheyas/Arabic/wiki/His-Knowledge)
