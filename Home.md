@@ -51,6 +51,8 @@ Welcome to the Arabic wiki!
 
 [Clouds](https://github.com/igheyas/Arabic/wiki/cloud)
 
+[Come both of you](https://github.com/igheyas/Arabic/wiki/Come)
+
 [Created](https://github.com/igheyas/Arabic/wiki/Created)
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
