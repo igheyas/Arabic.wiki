@@ -146,7 +146,7 @@ Welcome to the Arabic wiki!
 
 
 
-[For he](https://github.com/igheyas/Arabic/wiki/For-him)
+[For him](https://github.com/igheyas/Arabic/wiki/For-him)
 
 [For it](https://github.com/igheyas/Arabic/wiki/For-it)
 
