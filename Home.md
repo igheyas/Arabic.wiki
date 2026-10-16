@@ -108,6 +108,8 @@ Welcome to the Arabic wiki!
 
 [Equal](https://github.com/igheyas/Arabic/wiki/Equal)
 
+[Equivalent](https://github.com/igheyas/Arabic/wiki/Equivalent)
+
 [Ever-living](https://github.com/igheyas/Arabic/wiki/Ever_living)
 
 [Every](https://github.com/igheyas/Arabic/wiki/Every)
