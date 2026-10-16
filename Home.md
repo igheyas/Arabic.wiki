@@ -216,6 +216,8 @@ Welcome to the Arabic wiki!
 
 [Inhaling](https://github.com/igheyas/Arabic/wiki/inhaling)
 
+[Intends](https://github.com/igheyas/Arabic/wiki/He-intends)
+
 [Intercede](https://github.com/igheyas/Arabic/wiki/Intercede)
 
 [Into](https://github.com/igheyas/Arabic/wiki/Into-Him)
