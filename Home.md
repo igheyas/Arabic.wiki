@@ -57,6 +57,8 @@ Welcome to the Arabic wiki!
 
 [Come both of you](https://github.com/igheyas/Arabic/wiki/Come)
 
+[His command](https://github.com/igheyas/Arabic/wiki/His-command)
+
 [He completed them](https://github.com/igheyas/Arabic/wiki/He-completed-them)
 
 [Constructed](https://github.com/igheyas/Arabic/wiki/Constructed)
