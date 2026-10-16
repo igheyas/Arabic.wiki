@@ -9,6 +9,8 @@ Welcome to the Arabic wiki!
 
 [And](https://github.com/igheyas/Arabic/wiki/And)
 
+[Anyone](https://github.com/igheyas/Arabic/wiki/Anyone)
+
 [After them](https://github.com/igheyas/Arabic/wiki/After-them)
 
 [Almost](https://github.com/igheyas/Arabic/wiki/Almost)
