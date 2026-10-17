@@ -55,6 +55,8 @@ Welcome to the Arabic wiki!
 
 [Clay](https://github.com/igheyas/Arabic/wiki/Clay)
 
+[Clinging Substance](https://github.com/igheyas/Arabic/wiki/Clinging-Substance)
+
 [Clouds](https://github.com/igheyas/Arabic/wiki/cloud)
 
 [Come both of you](https://github.com/igheyas/Arabic/wiki/Come)
