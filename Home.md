@@ -63,6 +63,8 @@ Welcome to the Arabic wiki!
 
 [Clouds](https://github.com/igheyas/Arabic/wiki/cloud)
 
+[Clothed](https://github.com/igheyas/Arabic/wiki/We-clothed)
+
 [Come both of you](https://github.com/igheyas/Arabic/wiki/Come)
 
 [His command](https://github.com/igheyas/Arabic/wiki/His-command)
