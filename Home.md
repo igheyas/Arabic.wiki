@@ -53,6 +53,8 @@ Welcome to the Arabic wiki!
 
 [And certainly](https://github.com/igheyas/Arabic/wiki/And-certainly)
 
+[Chewed like Substance](https://github.com/igheyas/Arabic/wiki/Chewed-like-Substance)
+
 [Clay](https://github.com/igheyas/Arabic/wiki/Clay)
 
 [Clinging Substance](https://github.com/igheyas/Arabic/wiki/Clinging-Substance)
