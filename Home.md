@@ -154,6 +154,8 @@ Welcome to the Arabic wiki!
 
 [Flaw](https://github.com/igheyas/Arabic/wiki/Flaw)
 
+[Flesh](https://github.com/igheyas/Arabic/wiki/Flesh)
+
 
 
 [For him](https://github.com/igheyas/Arabic/wiki/For-him)
