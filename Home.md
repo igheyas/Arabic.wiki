@@ -361,6 +361,8 @@ Welcome to the Arabic wiki!
 
 [So that you remember](https://github.com/igheyas/Arabic/wiki/So-that-you-remember)
 
+[A resting place](https://github.com/igheyas/Arabic/wiki/Resting-Place)
+
 [So Return](https://github.com/igheyas/Arabic/wiki/So-Return)
 
 [Will Return](https://github.com/igheyas/Arabic/wiki/Will-Return)
