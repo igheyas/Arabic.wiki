@@ -79,6 +79,8 @@ Welcome to the Arabic wiki!
 
 [Creation](https://github.com/igheyas/Arabic/wiki/Creation)
 
+[Of the creators](https://github.com/igheyas/Arabic/wiki/Creators)
+
 # D
 [Day](https://github.com/igheyas/Arabic/wiki/day)
 
