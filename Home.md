@@ -15,6 +15,8 @@ Welcome to the Arabic wiki!
 
 [Almost](https://github.com/igheyas/Arabic/wiki/Almost)
 
+[Another](https://github.com/igheyas/Arabic/wiki/Another)
+
 [Any](https://github.com/igheyas/Arabic/wiki/Any)
 
 [With Anything](https://github.com/igheyas/Arabic/wiki/With-Anything)
