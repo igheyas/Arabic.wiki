@@ -148,6 +148,8 @@ Welcome to the Arabic wiki!
 
 [But we find it](https://github.com/igheyas/Arabic/wiki/Fiind)
 
+[Firm](https://github.com/igheyas/Arabic/wiki/Firm)
+
 [Firmly Fixed](https://github.com/igheyas/Arabic/wiki/Firmly-Fixed)
 
 [Firm Mountains](https://github.com/igheyas/Arabic/wiki/firm-mountains)
