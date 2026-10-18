@@ -3,6 +3,8 @@ Welcome to the Arabic wiki!
 [Grammar](https://github.com/igheyas/Arabic/wiki/Male-and-Female-Pronoun)
 
 # A
+[Able](https://github.com/igheyas/Arabic/wiki/Able)
+
 [Above it](https://github.com/igheyas/Arabic/wiki/Above-it)
 
 [One above another](https://github.com/igheyas/Arabic/wiki/One-above-another)
