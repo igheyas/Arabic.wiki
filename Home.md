@@ -118,6 +118,8 @@ Welcome to the Arabic wiki!
 
 [Earth](https://github.com/igheyas/Arabic/wiki/Earth)
 
+[Emitted](https://github.com/igheyas/Arabic/wiki/Emitted)
+
 [Encompass](https://github.com/igheyas/Arabic/wiki/Encompass)
 
 [Epochs](https://github.com/igheyas/Arabic/wiki/Epochs)
