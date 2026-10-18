@@ -120,6 +120,8 @@ Welcome to the Arabic wiki!
 
 [Emitted](https://github.com/igheyas/Arabic/wiki/Emitted)
 
+[Ejected](https://github.com/igheyas/Arabic/wiki/Ejected)
+
 [Encompass](https://github.com/igheyas/Arabic/wiki/Encompass)
 
 [Epochs](https://github.com/igheyas/Arabic/wiki/Epochs)
