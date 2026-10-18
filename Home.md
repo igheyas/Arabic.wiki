@@ -302,6 +302,8 @@ Welcome to the Arabic wiki!
 
 [(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
 
+[A Mixture](https://github.com/igheyas/Arabic/wiki/Mixture)
+
 [Moon](https://github.com/igheyas/Arabic/wiki/Moon)
 
 [Moreover](https://github.com/igheyas/Arabic/wiki/Then)
