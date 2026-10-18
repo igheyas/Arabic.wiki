@@ -391,6 +391,8 @@ Welcome to the Arabic wiki!
 
 [You see](https://github.com/igheyas/Arabic/wiki/You-See)
 
+[Semen](https://github.com/igheyas/Arabic/wiki/Semen)
+
 [Seven](https://github.com/igheyas/Arabic/wiki/Seven)
 
 [Severe](https://github.com/igheyas/Arabic/wiki/Severe)
