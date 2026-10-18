@@ -396,6 +396,8 @@ Welcome to the Arabic wiki!
 
 [And he revealed](https://github.com/igheyas/Arabic/wiki/Revealed)
 
+[Ribs](https://github.com/igheyas/Arabic/wiki/Ribs)
+
 [Rivals](https://github.com/igheyas/Arabic/wiki/Rivals)
 
 [Rivers](https://github.com/igheyas/Arabic/wiki/Rivers)
