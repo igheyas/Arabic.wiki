@@ -367,6 +367,8 @@ Welcome to the Arabic wiki!
 
 [His Progeny](https://github.com/igheyas/Arabic/wiki/His-Progeny)
 
+[Proportioned](https://github.com/igheyas/Arabic/wiki/Fashioned-Him)
+
 [Punishment](https://github.com/igheyas/Arabic/wiki/Punishment)
 
 # R
