@@ -473,6 +473,9 @@ Welcome to the Arabic wiki!
 [Vision](https://github.com/igheyas/Arabic/wiki/The-Vision)
 
 # W
+
+[Was not](https://github.com/igheyas/Arabic/wiki/Was-Not)
+
 [Water](https://github.com/igheyas/Arabic/wiki/Water)
 
 [Waiting](https://github.com/igheyas/Arabic/wiki/Waiting)
