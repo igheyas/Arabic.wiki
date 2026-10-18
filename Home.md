@@ -152,6 +152,8 @@ Welcome to the Arabic wiki!
 
 [Fear](https://github.com/igheyas/Arabic/wiki/Fear)
 
+[Female](https://github.com/igheyas/Arabic/wiki/Female)
+
 [Filled](https://github.com/igheyas/Arabic/wiki/Filled)
 
 [But we find it](https://github.com/igheyas/Arabic/wiki/Fiind)
