@@ -237,6 +237,7 @@ Welcome to the Arabic wiki!
 [In](https://github.com/igheyas/Arabic/wiki/In)
 
 [Do you indeed](https://github.com/igheyas/Arabic/wiki/Do-You-Indeed)
+[Indeed](https://github.com/igheyas/Arabic/wiki/Indeed)
 
 [Therein](https://github.com/igheyas/Arabic/wiki/Therein)
 
