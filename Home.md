@@ -428,6 +428,8 @@ Welcome to the Arabic wiki!
 
 [Six](https://github.com/igheyas/Arabic/wiki/Six)
 
+[By the sky](https://github.com/igheyas/Arabic/wiki/By-the-sky)
+
 [Sleep](https://github.com/igheyas/Arabic/wiki/Sleep)
 
 
