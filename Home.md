@@ -329,6 +329,8 @@ Welcome to the Arabic wiki!
 
 [Night](https://github.com/igheyas/Arabic/wiki/The-Night)
 
+[Night-comer](https://github.com/igheyas/Arabic/wiki/Night%E2%80%90comer)
+
 [No](https://github.com/igheyas/Arabic/wiki/No)
 
 [Not](https://github.com/igheyas/Arabic/wiki/Not)
