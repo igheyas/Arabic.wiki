@@ -503,6 +503,8 @@ Welcome to the Arabic wiki!
 
 # W
 
+[Was](https://github.com/igheyas/Arabic/wiki/Was)
+
 [Was not](https://github.com/igheyas/Arabic/wiki/Was-Not)
 
 [Water](https://github.com/igheyas/Arabic/wiki/Water)
