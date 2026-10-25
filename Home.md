@@ -291,6 +291,8 @@ Welcome to the Arabic wiki!
 
 [Lest](https://github.com/igheyas/Arabic/wiki/Lest)
 
+[Lesson](https://github.com/igheyas/Arabic/wiki/Lesson)
+
 [and Life](https://github.com/igheyas/Arabic/wiki/and-Life)
 
 [Listen](https://github.com/igheyas/Arabic/wiki/Listen)
