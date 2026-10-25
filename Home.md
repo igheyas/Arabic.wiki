@@ -407,6 +407,8 @@ Welcome to the Arabic wiki!
 
 # R
 
+[Reason](https://github.com/igheyas/Arabic/wiki/Reason)
+
 [So that you remember](https://github.com/igheyas/Arabic/wiki/So-that-you-remember)
 
 [A resting place](https://github.com/igheyas/Arabic/wiki/Resting-Place)
