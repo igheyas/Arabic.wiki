@@ -55,6 +55,8 @@ Welcome to the Arabic wiki!
 
 [Bones](https://github.com/igheyas/Arabic/wiki/Bone)
 
+[Bowels](https://github.com/igheyas/Arabic/wiki/Bowels)
+
 [Breathed him](https://github.com/igheyas/Arabic/wiki/Breathed-him)
 
 [Bursts](https://github.com/igheyas/Arabic/wiki/Bursts)
