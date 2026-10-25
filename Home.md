@@ -396,6 +396,8 @@ Welcome to the Arabic wiki!
 
 [Proportioned](https://github.com/igheyas/Arabic/wiki/Fashioned-Him)
 
+[Provision](https://github.com/igheyas/Arabic/wiki/Provision)
+
 [Punishment](https://github.com/igheyas/Arabic/wiki/Punishment)
 
 # R
