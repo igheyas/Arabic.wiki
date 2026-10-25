@@ -210,6 +210,8 @@ Welcome to the Arabic wiki!
 
 [God](https://github.com/igheyas/Arabic/wiki/God)
 
+[Good](https://github.com/igheyas/Arabic/wiki/Good)
+
 [Made good](https://github.com/igheyas/Arabic/wiki/Made-Good)
 
 [The Most Gracious](https://github.com/igheyas/Arabic/wiki/The-Most-Gracious)
