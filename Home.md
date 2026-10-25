@@ -329,6 +329,8 @@ Welcome to the Arabic wiki!
 
 [All-mighty](https://github.com/igheyas/Arabic/wiki/All%E2%80%90Mighty)
 
+[Milk](https://github.com/igheyas/Arabic/wiki/Milk)
+
 [(as) Missiles](https://github.com/igheyas/Arabic/wiki/Missiles)
 
 [A Mixture](https://github.com/igheyas/Arabic/wiki/Mixture)
