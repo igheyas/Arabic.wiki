@@ -255,6 +255,8 @@ Welcome to the Arabic wiki!
 
 [Inhaling](https://github.com/igheyas/Arabic/wiki/inhaling)
 
+[Is](https://github.com/igheyas/Arabic/wiki/Is)
+
 [and it is](https://github.com/igheyas/Arabic/wiki/To-be)
 
 [Intends](https://github.com/igheyas/Arabic/wiki/He-intends)
@@ -263,7 +265,9 @@ Welcome to the Arabic wiki!
 
 [Into](https://github.com/igheyas/Arabic/wiki/Into-Him)
 
-[Is](https://github.com/igheyas/Arabic/wiki/Is)
+[Intoxicant](https://github.com/igheyas/Arabic/wiki/Intoxicant)
+
+
 
 # J
 
