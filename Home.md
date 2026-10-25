@@ -439,6 +439,8 @@ Welcome to the Arabic wiki!
 
 [Sight](https://github.com/igheyas/Arabic/wiki/Sight)
 
+[surely a sign](https://github.com/igheyas/Arabic/wiki/Surely-a-sign)
+
 [Single](https://github.com/igheyas/Arabic/wiki/Single)
 
 [Sit](https://github.com/igheyas/Arabic/wiki/Sit)
