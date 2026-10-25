@@ -417,6 +417,8 @@ Welcome to the Arabic wiki!
 
 [Punishment](https://github.com/igheyas/Arabic/wiki/Punishment)
 
+[Pure](https://github.com/igheyas/Arabic/wiki/Pure)
+
 # R
 
 [Reason](https://github.com/igheyas/Arabic/wiki/Reason)
