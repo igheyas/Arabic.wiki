@@ -389,6 +389,8 @@ Welcome to the Arabic wiki!
 
 [Pairs](https://github.com/igheyas/Arabic/wiki/Pairs)
 
+[Palatable](https://github.com/igheyas/Arabic/wiki/Palatable)
+
 [Parted](https://github.com/igheyas/Arabic/wiki/Parted)
 
 [Passes](https://github.com/igheyas/Arabic/wiki/Passes)
