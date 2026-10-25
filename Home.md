@@ -51,6 +51,8 @@ Welcome to the Arabic wiki!
 
 [Blessed is](https://github.com/igheyas/Arabic/wiki/Blessed)
 
+[Blood](https://github.com/igheyas/Arabic/wiki/Blood)
+
 [Boils up](https://github.com/igheyas/Arabic/wiki/Boils-up)
 
 [Bones](https://github.com/igheyas/Arabic/wiki/Bone)
