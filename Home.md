@@ -39,6 +39,8 @@ Welcome to the Arabic wiki!
 
 [He Began](https://github.com/igheyas/Arabic/wiki/Began)
 
+[their bellies](https://github.com/igheyas/Arabic/wiki/Their-bellies)
+
 [Believe](https://github.com/igheyas/Arabic/wiki/Believe)
 
 [Best](https://github.com/igheyas/Arabic/wiki/Best)
