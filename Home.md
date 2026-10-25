@@ -465,6 +465,8 @@ Welcome to the Arabic wiki!
 
 # T
 
+[You take](https://github.com/igheyas/Arabic/wiki/You-take)
+
 [He may test you](https://github.com/igheyas/Arabic/wiki/He-may-test)
 
 [For them](https://github.com/igheyas/Arabic/wiki/For-them)
