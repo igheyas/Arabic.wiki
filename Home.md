@@ -90,6 +90,8 @@ Welcome to the Arabic wiki!
 [Of the creators](https://github.com/igheyas/Arabic/wiki/Creators)
 
 # D
+[Date-palm](https://github.com/igheyas/Arabic/wiki/Date%E2%80%90Palm)
+
 [Day](https://github.com/igheyas/Arabic/wiki/day)
 
 [Death](https://github.com/igheyas/Arabic/wiki/Death)
