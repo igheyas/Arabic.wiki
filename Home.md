@@ -63,6 +63,8 @@ Welcome to the Arabic wiki!
 
 [Cast](https://github.com/igheyas/Arabic/wiki/Cast)
 
+[Cattle](https://github.com/igheyas/Arabic/wiki/Cattle)
+
 [And certainly](https://github.com/igheyas/Arabic/wiki/And-certainly)
 
 [Chewed like Substance](https://github.com/igheyas/Arabic/wiki/Chewed-like-Substance)
