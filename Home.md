@@ -214,6 +214,8 @@ Welcome to the Arabic wiki!
 
 [The Most Gracious](https://github.com/igheyas/Arabic/wiki/The-Most-Gracious)
 
+[the grapes](https://github.com/igheyas/Arabic/wiki/Grapes)
+
 [The Most Great](https://github.com/igheyas/Arabic/wiki/The-Most-Great)
 
 [To Guard](https://github.com/igheyas/Arabic/wiki/To-guard)
