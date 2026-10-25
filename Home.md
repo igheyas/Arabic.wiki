@@ -126,6 +126,8 @@ Welcome to the Arabic wiki!
 
 [The Dominion](https://github.com/igheyas/Arabic/wiki/The-Dominion)
 
+[Drink](https://github.com/igheyas/Arabic/wiki/Drink)
+
 [Drinkers](https://github.com/igheyas/Arabic/wiki/Drinkers)
 
 [Drop](https://github.com/igheyas/Arabic/wiki/Drop)
